@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+<Folder>
+  <name>Libraries</name>
+  <Placemark>
+    <name>Leavey Lib</name>
+    <Point><coordinates>-118.2831,34.0217</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Doheny Lib</name>
+    <Point><coordinates>-118.2842,34.0203</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Seaver Lib</name>
+    <Point><coordinates>-118.2889,34.0200</coordinates></Point>
+  </Placemark>
+</Folder>
+
+<Folder>
+  <name>Eateries</name>
+  <Placemark>
+    <name>CAVA</name>
+    <Point><coordinates>-118.2844,34.0250</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>RockReillys</name>
+    <Point><coordinates>-118.2842,34.0240</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CG Juice</name>
+    <Point><coordinates>-118.2861,34.0203</coordinates></Point>
+  </Placemark>
+</Folder>
+
+<Folder>
+  <name>Waterworks</name>
+  <Placemark>
+    <name>Village Ftn</name>
+    <Point><coordinates>-118.2850,34.0253</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Tommy Ftn</name>
+    <Point><coordinates>-118.2853,34.0203</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Parkside Ftn</name>
+    <Point><coordinates>-118.2908,34.0192</coordinates></Point>
+  </Placemark>
+</Folder>
+
+<Folder>
+  <name>Departments</name>
+  <Placemark>
+    <name>Sol Price</name>
+    <Point><coordinates>-118.2836,34.0194</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Arch School</name>
+    <Point><coordinates>-118.2875,34.0192</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>Hughes EEC</name>
+    <Point><coordinates>-118.2900,34.0200</coordinates></Point>
+  </Placemark>
+</Folder>
+
+<Placemark>
+  <name>Home</name>
+  <Point><coordinates>-118.2807334,34.0266757</coordinates></Point>
+</Placemark>
+
+<Placemark>
+  <name>Convex Hull</name>
+  <Style>
+    <LineStyle>
+      <color>ff0000ff</color>
+      <width>3</width>
+    </LineStyle>
+    <PolyStyle>
+      <color>330000ff</color>
+    </PolyStyle>
+  </Style>
+  <Polygon>
+    <outerBoundaryIs>
+      <LinearRing>
+        <coordinates>
+-118.2908,34.0192 -118.2850,34.0253 -118.2807334,34.0266757 -118.2836,34.0194 -118.2875,34.0192 -118.2908,34.0192
+        </coordinates>
+      </LinearRing>
+    </outerBoundaryIs>
+  </Polygon>
+</Placemark>
+
+<Placemark>
+  <name>Home to CAVA</name>
+  <Style>
+    <LineStyle>
+      <color>ff00ff00</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <LineString>
+    <coordinates>
+-118.2807334,34.0266757 -118.2844,34.0250
+    </coordinates>
+  </LineString>
+</Placemark>
+
+<Placemark>
+  <name>Home to RockReillys</name>
+  <Style>
+    <LineStyle>
+      <color>ff00ff00</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <LineString>
+    <coordinates>
+-118.2807334,34.0266757 -118.2842,34.0240
+    </coordinates>
+  </LineString>
+</Placemark>
+
+<Placemark>
+  <name>Home to Village Ftn</name>
+  <Style>
+    <LineStyle>
+      <color>ff00ff00</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <LineString>
+    <coordinates>
+-118.2807334,34.0266757 -118.2850,34.0253
+    </coordinates>
+  </LineString>
+</Placemark>
+
+<Placemark>
+  <name>Home to Leavey Lib</name>
+  <Style>
+    <LineStyle>
+      <color>ff00ff00</color>
+      <width>3</width>
+    </LineStyle>
+  </Style>
+  <LineString>
+    <coordinates>
+-118.2807334,34.0266757 -118.2831,34.0217
+    </coordinates>
+  </LineString>
+</Placemark>
+
+</Document>
+</kml>
